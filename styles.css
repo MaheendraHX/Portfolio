@@ -39,7 +39,6 @@ body:not(.js-enabled) [data-reveal]{opacity:1;transform:none}
 @media(max-width:720px){body.js-enabled.intro-open{height:100svh}}
 @media(prefers-reduced-motion:reduce){body.js-enabled.intro-open{height:auto;overflow:auto}}
 body.js-enabled.intro-open .archive{display:none}
-
 /* ================================================================
    MAHEENDRA MENON — MONOCHROME EDITORIAL REDESIGN
    Targeted overrides: existing certificate rules are preserved.
