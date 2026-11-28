@@ -14,6 +14,6 @@
   const themeColor = document.querySelector('meta[name="theme-color"]');
 
   if (themeColor) {
-    themeColor.content = theme === 'light' ? '#F8F9F5' : '#080808';
+    themeColor.content = theme === 'light' ? '#f4f1ea' : '#080808';
   }
 })();

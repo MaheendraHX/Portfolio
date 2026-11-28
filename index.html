@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080808">
+  <meta name="theme-color" content="#0b0a09">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <meta name="description" content="Maheendra Menon's corner of the internet: a collection of software, interfaces, and experiments built in Kerala.">
   <meta name="author" content="Maheendra Menon">
@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <style id="theme-token-fallback">:root,html{--paper:#080808;--paper-2:#151515;--ink:#f4f4f1;--soft-ink:#d8d8d2;--muted:#9a9a94;--rule:rgba(244,244,241,.2);--accent:#f4f4f1;--accent-dark:#aaa9a2;--mono:'IBM Plex Mono',ui-monospace,SFMono-Regular,Consolas,monospace;--sans:'Space Grotesk',Arial,sans-serif;--ease:cubic-bezier(.2,.8,.2,1);--gutter:clamp(20px,5vw,76px)}html[data-theme="light"]{--paper:#F8F9F5;--paper-2:#E8EEE8;--ink:#173D2B;--soft-ink:#345343;--muted:#5B6E61;--rule:rgba(23,61,43,.18);--accent:#47745A;--accent-dark:#315840;color-scheme:light}</style>
+  <style id="theme-token-fallback">:root,html{--paper:#0b0a09;--paper-2:#161514;--ink:#f2f0eb;--soft-ink:#d6d3cb;--muted:#9c9992;--rule:rgba(242,240,235,.16);--accent:#e2664a;--accent-dark:#c94932;--mono:'IBM Plex Mono',ui-monospace,SFMono-Regular,Consolas,monospace;--sans:'Space Grotesk',Arial,sans-serif;--ease:cubic-bezier(.2,.8,.2,1);--gutter:clamp(20px,5vw,76px)}html[data-theme="light"]{--paper:#f4f1ea;--paper-2:#e7e3d9;--ink:#191715;--soft-ink:#35322d;--muted:#5f5b53;--rule:rgba(25,23,21,.16);--accent:#a8452f;--accent-dark:#8a3623;color-scheme:light}</style>
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
 </head>
@@ -46,28 +46,29 @@
 
   <main>
     <section class="intro" id="home" aria-labelledby="hero-title">
-      <div class="intro-topline mono"><span>INDEPENDENTLY MADE / SOMEWHERE BETWEEN CLASSES</span><span>KERALA, INDIA</span></div>
       <div class="hero-layout">
         <div class="hero-copy">
           <p class="eyebrow"><span class="status-dot"></span> CSE STUDENT · DEVELOPER · KERALA, INDIA</p>
           <h1 id="hero-title" class="hero-title" aria-label="Maheendra Menon"><span class="hero-line" data-split>MAHEENDRA</span><span class="hero-line hero-line-second"><span data-split>MENON</span><span class="hero-period">.</span></span></h1>
           <div class="hero-bottomline">
-            <p class="hero-statement">I make things because<br>I want to see if I can.</p>
+            <p class="hero-statement">A personal AI assistant, a study workspace, a game you play with your hands,<br>and a platform for finding the people to build with.</p>
             <div class="hero-actions">
-              <a class="enter-link" id="enterWork" href="#work"><span>COME HAVE A LOOK</span><span class="arrow-down" aria-hidden="true">↘</span></a>
-              <a class="quiet-link" href="#contact">OR SAY HELLO <span aria-hidden="true">↗</span></a>
+              <a class="enter-link" id="enterWork" href="#work"><span>SEE THE WORK</span><span class="arrow-down" aria-hidden="true">↘</span></a>
+              <a class="quiet-link" href="#contact">SAY HELLO <span aria-hidden="true">↗</span></a>
             </div>
           </div>
         </div>
-        <aside class="hero-aside" aria-label="A note about this site">
-          <span class="aside-index mono">FIELD NOTES&nbsp; № 01</span>
-          <span class="aside-rule" aria-hidden="true"></span>
-          <p>A personal collection of software, interfaces, and ideas that escaped the notes app.</p>
-          <span class="aside-foot mono">NO PARTICULAR ORDER. STILL IN PROGRESS.</span>
+        <aside class="hero-index" aria-label="Things I have built">
+          <span class="hero-index-label mono">BUILT SO FAR</span>
+          <ul class="hero-index-list">
+            <li><a href="mavis.html"><span class="hi-mark"><img src="mavis-logo.svg" alt=""></span><span class="hi-name">Mavis</span><span class="hi-tag mono">AI</span></a></li>
+            <li><a href="kevin.html"><span class="hi-mark hi-mark-letter" aria-hidden="true">K</span><span class="hi-name">Kevin</span><span class="hi-tag mono">STUDY</span></a></li>
+            <li><a href="gesture-math.html"><span class="hi-mark"><img src="gesture-math-logo-light.png" alt="" loading="lazy"></span><span class="hi-name">Gesture Math</span><span class="hi-tag mono">CV</span></a></li>
+            <li><a href="syndeo.html"><span class="hi-mark"><img src="assets/images/syndeo/syndeo-mark-light.svg" alt="" loading="lazy"></span><span class="hi-name">SYNDEO</span><span class="hi-tag mono">JAVA</span></a></li>
+          </ul>
         </aside>
       </div>
-      <div class="intro-bottom mono"><span>SCROLL OR USE THE INDEX</span><span>PORTFOLIO / 2026</span></div>
-      <span class="hero-side-note mono" aria-hidden="true">THOUGHT, THEN CODE</span>
+      <div class="intro-bottom mono"><span>PORTFOLIO / 2026</span></div>
     </section>
 
     <div class="archive" id="archive">
@@ -91,20 +92,26 @@
         <div class="work-content">
           <div class="section-heading-row" data-reveal>
             <div><p class="eyebrow">A SMALL, GROWING ARCHIVE</p><h2 id="work-title" class="section-heading">Made to find out.</h2></div>
-            <p class="heading-note">Four projects. Four different rabbit holes.<br>No claim that any of them are finished.</p>
+            <p class="heading-note">Four builds, in the order they happened.</p>
           </div>
 
           <article class="project project-mavis" data-reveal>
             <div class="project-visual mavis-visual" aria-label="Mavis project mark">
-              <span class="visual-index mono">01 — ASSISTANT / IN PROGRESS</span>
-              <img src="https://maheendrahx.github.io/Portfolio/mavis-logo.svg" alt="Mavis mark" loading="lazy">
-              <span class="visual-caption mono">A PERSONAL BUILD, BEING REBUILT</span>
+              <img src="mavis-logo.svg" alt="Mavis mark" loading="lazy">
+              <dl class="plate-spec mono">
+                <div><dt>MODEL</dt><dd>Gemini 2.5 Flash</dd></div>
+                <div><dt>FALLBACK</dt><dd>Groq Compound</dd></div>
+                <div><dt>BACKEND</dt><dd>FastAPI · Python</dd></div>
+                <div><dt>FRONTEND</dt><dd>React · Tailwind</dd></div>
+                <div><dt>DEPLOY</dt><dd>Render + Vercel</dd></div>
+                <div><dt>STATE</dt><dd>Rebuilding</dd></div>
+              </dl>
             </div>
             <div class="project-copy">
               <div class="project-kicker mono"><span>01</span><span>AI PRODUCT UI</span><span>BEING REBUILT</span></div>
               <h3>Mavis<span class="project-period">.</span></h3>
               <p class="project-deck">A multimodal AI assistant for live web research, file and image analysis, and conversations that keep their context close. The web version is being rebuilt.</p>
-              <div class="project-foot"><span class="project-stack">React <i>·</i> FastAPI <i>·</i> Python</span><span class="project-links"><a class="text-link" href="mavis.html">Read case study <span aria-hidden="true">↘</span></a><a class="text-link" href="https://mavis-gamma.vercel.app/" target="_blank" rel="noopener noreferrer">Project link <span aria-hidden="true">↗</span></a></span></div>
+              <div class="project-foot"><span class="project-stack">React <i>·</i> FastAPI <i>·</i> Python</span><span class="project-links"><a class="text-link" href="mavis.html">Read case study <span aria-hidden="true">↘</span></a></span></div>
             </div>
           </article>
 
@@ -120,10 +127,9 @@
 
           <article class="project project-gesture" data-reveal>
             <div class="project-visual gesture-visual">
-              <span class="visual-index mono">03 — COMPUTER VISION / LIVE</span>
-              <img src="https://maheendrahx.github.io/Portfolio/gesture-math-logo.png" alt="Gesture Math project mark" loading="lazy">
+              <img class="mark-dark" src="gesture-math-logo.png" alt="Gesture Math project mark" loading="lazy">
+              <img class="mark-light" src="gesture-math-logo-light.png" alt="" aria-hidden="true" loading="lazy">
               <span class="gesture-scribble" aria-hidden="true">hands, meet numbers</span>
-              <span class="visual-caption mono">INPUT: HANDS &nbsp; / &nbsp; OUTPUT: AN ANSWER</span>
             </div>
             <div class="project-copy">
               <div class="project-kicker mono"><span>03</span><span>COMPUTER VISION</span><span>LIVE</span></div>
@@ -133,15 +139,22 @@
             </div>
           </article>
 
-         <article class="project project-disaster" data-reveal>
-  <div class="disaster-art">
-    <span class="disaster-number" aria-hidden="true">04</span>
+         <article class="project project-syndeo" data-reveal>
+  <div class="syndeo-art">
     <img
+      class="mark-dark"
       src="assets/images/syndeo/syndeo-mark.svg"
       alt="SYNDEO connected-node mark"
       loading="lazy"
     >
-    <span class="disaster-caption mono">GOOD IDEAS<br>DON’T HAPPEN ALONE.</span>
+    <img
+      class="mark-light"
+      src="assets/images/syndeo/syndeo-mark-light.svg"
+      alt=""
+      aria-hidden="true"
+      loading="lazy"
+    >
+    <span class="syndeo-caption mono">GOOD IDEAS<br>DON’T HAPPEN ALONE.</span>
   </div>
 
   <div class="project-copy">
@@ -188,19 +201,20 @@
         <div class="section-rail"><span class="section-number mono">03 / THE PAPER TRAIL</span><span class="section-tick" aria-hidden="true"></span></div>
         <div class="certificates-content">
           <p class="eyebrow">COURSES, WORKSHOPS & OTHER RECEIPTS</p>
-          <div class="cert-heading-row"><h2 id="certificates-title" class="section-heading">Things I’ve<br>learned along the way.</h2><p class="heading-note">An archive, not a leaderboard.<br>Open an entry to see the document.</p></div>
+          <div class="cert-heading-row"><h2 id="certificates-title" class="cert-heading">Things I’ve<br>learned along the way.</h2><p class="heading-note">Open an entry to see the document.</p></div>
           <div class="certificate-list">
-            <details class="certificate-entry"><summary><span class="certificate-no mono">01</span><span class="certificate-name">Software Engineering 101</span><span class="certificate-issuer">ADVAY Workshops · IEEE Computer Society TocH &amp; Core.ai</span><span class="certificate-date mono">FEB 13, 2026</span><span class="certificate-open" aria-hidden="true">↗</span></summary><div class="certificate-preview"><img src="https://maheendrahx.github.io/Portfolio/cert-advay26.jpg" alt="Software Engineering 101 certificate" loading="lazy"><a href="https://maheendrahx.github.io/Portfolio/cert-advay26.jpg" target="_blank" rel="noopener noreferrer">Open full certificate ↗</a></div></details>
-            <details class="certificate-entry"><summary><span class="certificate-no mono">02</span><span class="certificate-name">AI Industry Internship</span><span class="certificate-issuer">Lifosys Digital Systems &amp; Aiilab</span><span class="certificate-date mono">JUN 3 – JUL 3, 2026</span><span class="certificate-open" aria-hidden="true">↗</span></summary><div class="certificate-preview"><img src="https://maheendrahx.github.io/Portfolio/cert-lifosys-aiilab.jpg" alt="AI Industry Internship certificate" loading="lazy"><a href="https://maheendrahx.github.io/Portfolio/cert-lifosys-aiilab.jpg" target="_blank" rel="noopener noreferrer">Open full certificate ↗</a></div></details>
-            <details class="certificate-entry"><summary><span class="certificate-no mono">03</span><span class="certificate-name">Wireless Robotic Car</span><span class="certificate-issuer">TATHVA ’25 · NIT Calicut</span><span class="certificate-date mono">OCT 24–26, 2025</span><span class="certificate-open" aria-hidden="true">↗</span></summary><div class="certificate-preview"><img src="https://maheendrahx.github.io/Portfolio/cert-tathva25.jpg" alt="Wireless Robotic Car workshop certificate" loading="lazy"><a href="https://maheendrahx.github.io/Portfolio/cert-tathva25.jpg" target="_blank" rel="noopener noreferrer">Open full certificate ↗</a></div></details>
-            <details class="certificate-entry"><summary><span class="certificate-no mono">04</span><span class="certificate-name">HACKLAB.exe: Cyber Security</span><span class="certificate-issuer">TECHFOSS 2026 · Toc H Dept. of CSE / IEEE-CS</span><span class="certificate-date mono">FEB 27, 2026</span><span class="certificate-open" aria-hidden="true">↗</span></summary><div class="certificate-preview"><img src="https://maheendrahx.github.io/Portfolio/cert-techfoss26.jpg" alt="HACKLAB.exe Cyber Security Workshop certificate" loading="lazy"><a href="https://maheendrahx.github.io/Portfolio/cert-techfoss26.jpg" target="_blank" rel="noopener noreferrer">Open full certificate ↗</a></div></details>
-            <details class="certificate-entry"><summary><span class="certificate-no mono">05</span><span class="certificate-name">Cyber Verse: Blue Teaming</span><span class="certificate-issuer">IEEE Computer Society Kerala Chapter</span><span class="certificate-date mono">JUN 26, 2026</span><span class="certificate-open" aria-hidden="true">↗</span></summary><div class="certificate-preview"><img src="https://maheendrahx.github.io/Portfolio/cert-cyberverse.jpg" alt="Cyber Verse Blue Teaming certificate" loading="lazy"><a href="https://maheendrahx.github.io/Portfolio/cert-cyberverse.jpg" target="_blank" rel="noopener noreferrer">Open full certificate ↗</a></div></details>
-            <details class="certificate-entry"><summary><span class="certificate-no mono">06</span><span class="certificate-name">Digital Edge 101</span><span class="certificate-issuer">IT-ITeS Sector Skills Council, Nasscom</span><span class="certificate-date mono">MAR 14, 2026</span><span class="certificate-open" aria-hidden="true">↗</span></summary><div class="certificate-preview"><img src="https://maheendrahx.github.io/Portfolio/cert-digital-edge-101.jpg" alt="Digital Edge 101 certificate of completion" loading="lazy"><a href="https://maheendrahx.github.io/Portfolio/cert-digital-edge-101.jpg" target="_blank" rel="noopener noreferrer">Open full certificate ↗</a></div></details>
-            <details class="certificate-entry"><summary><span class="certificate-no mono">07</span><span class="certificate-name">Digital Edge 101 — Gold</span><span class="certificate-issuer">FutureSkills Prime · NASSCOM IT-ITeS SSC</span><span class="certificate-date mono">JUL 2, 2026</span><span class="certificate-open" aria-hidden="true">↗</span></summary><div class="certificate-preview"><img src="https://maheendrahx.github.io/Portfolio/cert-futureskills-digital-edge-101-gold.jpg" alt="Digital Edge 101 Gold certificate" loading="lazy"><a href="https://maheendrahx.github.io/Portfolio/cert-futureskills-digital-edge-101-gold.jpg" target="_blank" rel="noopener noreferrer">Open full certificate ↗</a></div></details>
-            <details class="certificate-entry"><summary><span class="certificate-no mono">08</span><span class="certificate-name">AI Capabilities and Limitations</span><span class="certificate-issuer">Claude Academy</span><span class="certificate-date mono">AUG 26, 2026</span><span class="certificate-open" aria-hidden="true">↗</span></summary><div class="certificate-preview"><img src="https://maheendrahx.github.io/Portfolio/cert-claude-academy-ai-capabilities-limitations.png" alt="AI Capabilities and Limitations course completion badge" loading="lazy"><a href="https://maheendrahx.github.io/Portfolio/cert-claude-academy-ai-capabilities-limitations.png" target="_blank" rel="noopener noreferrer">Open full certificate ↗</a></div></details>
-            <details class="certificate-entry"><summary><span class="certificate-no mono">09</span><span class="certificate-name">AI Fluency: Framework &amp; Foundations</span><span class="certificate-issuer">Anthropic</span><span class="certificate-date mono">DATE NOT SPECIFIED</span><span class="certificate-open" aria-hidden="true">↗</span></summary><div class="certificate-preview"><img src="https://maheendrahx.github.io/Portfolio/cert-anthropic-ai-fluency.jpg" alt="AI Fluency: Framework and Foundations certificate of completion" loading="lazy"><a href="https://maheendrahx.github.io/Portfolio/cert-anthropic-ai-fluency.jpg" target="_blank" rel="noopener noreferrer">Open full certificate ↗</a></div></details>
+            <details class="certificate-entry"><summary><span class="certificate-no mono">01</span><span class="certificate-name">Software Engineering 101</span><span class="certificate-issuer">ADVAY Workshops · IEEE Computer Society TocH &amp; Core.ai</span><span class="certificate-date mono">FEB 13, 2026</span><span class="certificate-open" aria-hidden="true">↗</span></summary><div class="certificate-preview"><img src="cert-advay26.jpg" alt="Software Engineering 101 certificate" loading="lazy"><a href="cert-advay26.jpg" target="_blank" rel="noopener noreferrer">Open full certificate ↗</a></div></details>
+            <details class="certificate-entry"><summary><span class="certificate-no mono">02</span><span class="certificate-name">AI Industry Internship</span><span class="certificate-issuer">Lifosys Digital Systems &amp; Aiilab</span><span class="certificate-date mono">JUN 3 – JUL 3, 2026</span><span class="certificate-open" aria-hidden="true">↗</span></summary><div class="certificate-preview"><img src="cert-lifosys-aiilab.jpg" alt="AI Industry Internship certificate" loading="lazy"><a href="cert-lifosys-aiilab.jpg" target="_blank" rel="noopener noreferrer">Open full certificate ↗</a></div></details>
+            <details class="certificate-entry"><summary><span class="certificate-no mono">03</span><span class="certificate-name">Wireless Robotic Car</span><span class="certificate-issuer">TATHVA ’25 · NIT Calicut</span><span class="certificate-date mono">OCT 24–26, 2025</span><span class="certificate-open" aria-hidden="true">↗</span></summary><div class="certificate-preview"><img src="cert-tathva25.jpg" alt="Wireless Robotic Car workshop certificate" loading="lazy"><a href="cert-tathva25.jpg" target="_blank" rel="noopener noreferrer">Open full certificate ↗</a></div></details>
+            <details class="certificate-entry"><summary><span class="certificate-no mono">04</span><span class="certificate-name">HACKLAB.exe: Cyber Security</span><span class="certificate-issuer">TECHFOSS 2026 · Toc H Dept. of CSE / IEEE-CS</span><span class="certificate-date mono">FEB 27, 2026</span><span class="certificate-open" aria-hidden="true">↗</span></summary><div class="certificate-preview"><img src="cert-techfoss26.jpg" alt="HACKLAB.exe Cyber Security Workshop certificate" loading="lazy"><a href="cert-techfoss26.jpg" target="_blank" rel="noopener noreferrer">Open full certificate ↗</a></div></details>
+            <details class="certificate-entry"><summary><span class="certificate-no mono">05</span><span class="certificate-name">Cyber Verse: Blue Teaming</span><span class="certificate-issuer">IEEE Computer Society Kerala Chapter</span><span class="certificate-date mono">JUN 26, 2026</span><span class="certificate-open" aria-hidden="true">↗</span></summary><div class="certificate-preview"><img src="cert-cyberverse.jpg" alt="Cyber Verse Blue Teaming certificate" loading="lazy"><a href="cert-cyberverse.jpg" target="_blank" rel="noopener noreferrer">Open full certificate ↗</a></div></details>
+            <details class="certificate-entry"><summary><span class="certificate-no mono">06</span><span class="certificate-name">Digital Edge 101</span><span class="certificate-issuer">IT-ITeS Sector Skills Council, Nasscom</span><span class="certificate-date mono">MAR 14, 2026</span><span class="certificate-open" aria-hidden="true">↗</span></summary><div class="certificate-preview"><img src="cert-digital-edge-101.jpg" alt="Digital Edge 101 certificate of completion" loading="lazy"><a href="cert-digital-edge-101.jpg" target="_blank" rel="noopener noreferrer">Open full certificate ↗</a></div></details>
+            <details class="certificate-entry"><summary><span class="certificate-no mono">07</span><span class="certificate-name">Digital Edge 101 — Gold</span><span class="certificate-issuer">FutureSkills Prime · NASSCOM IT-ITeS SSC</span><span class="certificate-date mono">JUL 2, 2026</span><span class="certificate-open" aria-hidden="true">↗</span></summary><div class="certificate-preview"><img src="cert-futureskills-digital-edge-101-gold.jpg" alt="Digital Edge 101 Gold certificate" loading="lazy"><a href="cert-futureskills-digital-edge-101-gold.jpg" target="_blank" rel="noopener noreferrer">Open full certificate ↗</a></div></details>
+            <details class="certificate-entry"><summary><span class="certificate-no mono">08</span><span class="certificate-name">AI Capabilities and Limitations</span><span class="certificate-issuer">Claude Academy</span><span class="certificate-date mono">AUG 26, 2026</span><span class="certificate-open" aria-hidden="true">↗</span></summary><div class="certificate-preview"><img src="cert-claude-academy-ai-capabilities-limitations.png" alt="AI Capabilities and Limitations course completion badge" loading="lazy"><a href="cert-claude-academy-ai-capabilities-limitations.png" target="_blank" rel="noopener noreferrer">Open full certificate ↗</a></div></details>
+            <details class="certificate-entry"><summary><span class="certificate-no mono">09</span><span class="certificate-name">AI Fluency: Framework &amp; Foundations</span><span class="certificate-issuer">Anthropic</span><span class="certificate-date mono">DATE NOT SPECIFIED</span><span class="certificate-open" aria-hidden="true">↗</span></summary><div class="certificate-preview"><img src="cert-anthropic-ai-fluency.jpg" alt="AI Fluency: Framework and Foundations certificate of completion" loading="lazy"><a href="cert-anthropic-ai-fluency.jpg" target="_blank" rel="noopener noreferrer">Open full certificate ↗</a></div></details>
+            <details class="certificate-entry"><summary><span class="certificate-no mono">10</span><span class="certificate-name">Smart India Hackathon 2026 — Internal</span><span class="certificate-issuer">Toc H (TIST) · MoE Innovation Cell</span><span class="certificate-date mono">JUL 21 – SEP 14, 2026</span><span class="certificate-open" aria-hidden="true">↗</span></summary><div class="certificate-preview"><img src="cert-sih-2026.jpg" alt="Certificate of Appreciation for the Internal Smart India Hackathon 2026, awarded to Maheendra Menon of team Unriddle" loading="lazy"><a href="cert-sih-2026.jpg" target="_blank" rel="noopener noreferrer">Open full certificate ↗</a></div></details>
           </div>
-          <p class="certificate-note mono">NINE DOCUMENTS, KEPT IN THEIR ORIGINAL FORM.</p>
+          <p class="certificate-note mono">TEN DOCUMENTS, KEPT IN THEIR ORIGINAL FORM.</p>
         </div>
       </section>
 

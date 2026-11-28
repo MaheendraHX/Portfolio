@@ -34,14 +34,13 @@ script.js                   Reveals, scroll meter, theme toggle, nav
 theme-init.js               Pre-paint theme setup
 styles.css                  Base styles, layout, theme + palette rules
 case-study.css              Shared styles for the project pages
-syndeo.css                  SYNDEO case study additions
 mavis.html                  Case study — Mavis
 kevin.html                  Case study — Kevin
 gesture-math.html           Case study — Gesture Math
 syndeo.html                 Case study — SYNDEO
-disaster alert app.html.html  Case study — Disaster Alert
 sitemap.xml                 Sitemap
-assets/                     Logos, project marks, certificate images
+assets/                     Project screenshots and project marks
+cert-*.jpg|png              Certificate scans, opened from the archive
 ```
 
 ## Running locally
@@ -59,8 +58,8 @@ over HTTP.
 ## Deploying
 
 The repository is connected to Vercel, which serves the root as a static site. Push to `main`
-and it builds. Certificate files are also served from GitHub Pages (`maheendrahx.github.io/Portfolio`)
-so the full-size images open outside the site layout.
+and it builds. Certificate scans sit at the site root next to `index.html`, so they are served as
+plain files and open full size from the archive.
 
 ## Notes
 
