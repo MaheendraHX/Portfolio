@@ -32,7 +32,7 @@
         <div class="hero-copy">
           <h1 id="project-title">SYNDEO<span class="period">.</span></h1>
           <p class="lede">Good ideas don't happen alone.</p>
-          <p class="intro">SYNDEO is a student collaboration platform: find people by skill, interest, and availability, form circles, run projects, and track the tasks inside them. I built the frontend; the API and database were team work.</p>
+          <p class="intro">SYNDEO is a student collaboration platform: find people by skill, interest, and availability, form circles, run projects, and track the tasks inside them. I implemented the full stack, building on ideas and feedback from my teammates.</p>
           <div class="hero-actions">
             <a class="button-link" href="https://github.com/MaheendraHX/SYNDEO" target="_blank" rel="noopener noreferrer">VIEW SOURCE <span aria-hidden="true">↗</span></a>
             <span class="retired-note mono"><span class="status-dot"></span> RUNS LOCALLY · NO PUBLIC DEMO</span>
@@ -81,7 +81,7 @@
     <section class="case-section" aria-labelledby="features-title">
       <div class="section-rail mono"><span>02 / WHAT'S IN IT</span><span class="rail-line"></span></div>
       <div class="section-content">
-        <h2 id="features-title">What the frontend <br>covers.</h2>
+        <h2 id="features-title">What SYNDEO<br>supports.</h2>
         <ul class="feature-list">
           <li><span class="feature-no mono">01</span><span class="feature-name">Registration and login against the JWT-backed API</span></li>
           <li><span class="feature-no mono">02</span><span class="feature-name">Student profiles with skills, interests, and availability</span></li>
@@ -94,33 +94,70 @@
       </div>
     </section>
 
-    <section class="case-section" aria-labelledby="architecture-title">
-      <div class="section-rail mono"><span>03 / HOW IT'S BUILT</span><span class="rail-line"></span></div>
+    <section class="case-section" aria-labelledby="membership-title">
+      <div class="section-rail mono"><span>03 / MEMBERSHIP & INVITES</span><span class="rail-line"></span></div>
       <div class="section-content">
-        <h2 id="architecture-title">Where the frontend <br>ends.</h2>
-        <div class="stack">
-          <div class="stack-row"><span class="stack-layer mono">FRONTEND</span><span class="stack-tech">HTML · CSS · Vanilla JavaScript</span><span class="stack-note">Multi-page interface, one API wrapper for requests and tokens</span></div>
-          <div class="stack-row"><span class="stack-layer mono">API</span><span class="stack-tech">Java · Spring Boot · Spring JDBC</span><span class="stack-note">REST endpoints, stateless JWT filter, active-user checks</span></div>
-          <div class="stack-row"><span class="stack-layer mono">DATA</span><span class="stack-tech">MySQL 8.4 · Flyway migrations</span><span class="stack-note">Users, profiles, circles, projects, tasks</span></div>
-          <div class="stack-row"><span class="stack-layer mono">AUTH</span><span class="stack-tech">JWT · BCrypt</span><span class="stack-note">Bearer token attached to every protected request</span></div>
+        <h2 id="membership-title">Join directly today.<br>Invite next.</h2>
+        <div class="two-column">
+          <article>
+            <p class="label mono">CURRENTLY IMPLEMENTED</p>
+            <p>There is no invite lifecycle in the current build: signed-in users self-join circles through <code class="mono">POST /api/circles/{circleId}/join</code> and can join projects directly. Joining a circle-linked project requires active membership in its parent circle; task access and assignment require project membership.</p>
+          </article>
+          <article>
+            <p class="label mono">PLANNED INVITATION FLOW</p>
+            <p>A circle or project creator selects a person they want on the team. The invite appears in that person's notification bar. Accepting adds them to the invited circle or project; rejecting closes the invite without changing membership.</p>
+          </article>
         </div>
-        <div class="auth-note"><span class="label mono">RUNNING IT</span><p>The frontend, Spring Boot API, and MySQL database have to run together. There is no public deployment at the moment.</p></div>
+        <ol class="steps invite-steps">
+          <li><span class="step-no mono">01</span><h3>Send</h3><p>The creator chooses a member to invite to a circle or project team.</p><span class="step-meta mono">CREATOR → MEMBER</span></li>
+          <li><span class="step-no mono">02</span><h3>Notify</h3><p>The recipient sees the invitation in their notification bar and can review it.</p><span class="step-meta mono">PENDING RESPONSE</span></li>
+          <li><span class="step-no mono">03</span><h3>Decide</h3><p>Accept creates membership; reject dismisses the invite without adding the person.</p><span class="step-meta mono">ACCEPT · REJECT</span></li>
+        </ol>
+        <div class="scope-note"><strong>Phase 1 boundary:</strong> The current API supports direct self-join; invitation records, notifications, and accept/reject endpoints are not implemented yet. The future accept path must also preserve the existing active-parent-circle rule for circle-linked projects.</div>
       </div>
     </section>
 
-    <section class="case-section" aria-labelledby="notes-title">
-      <div class="section-rail mono"><span>04 / NOTES</span><span class="rail-line"></span></div>
+    <section class="case-section" aria-labelledby="architecture-title">
+      <div class="section-rail mono"><span>04 / BACKEND ARCHITECTURE</span><span class="rail-line"></span></div>
+      <div class="section-content">
+        <h2 id="architecture-title">The request path,<br>end to end.</h2>
+        <div class="stack">
+          <div class="stack-row"><span class="stack-layer mono">CLIENT</span><span class="stack-tech">HTML · CSS · Vanilla JavaScript</span><span class="stack-note">Multi-page UI; a shared API client sends the session's bearer token.</span></div>
+          <div class="stack-row"><span class="stack-layer mono">SECURITY</span><span class="stack-tech">Spring Security · JWT · BCrypt</span><span class="stack-note">Stateless bearer-token authentication; passwords are stored as BCrypt hashes.</span></div>
+          <div class="stack-row"><span class="stack-layer mono">API</span><span class="stack-tech">Java 25 · Spring Boot 3.5 · REST / JSON</span><span class="stack-note">Controllers validate request DTOs and delegate work to service classes.</span></div>
+          <div class="stack-row"><span class="stack-layer mono">SERVICES</span><span class="stack-tech">Spring services · JdbcTemplate</span><span class="stack-note">Business rules, membership checks, transactional creates, and explicit SQL.</span></div>
+          <div class="stack-row"><span class="stack-layer mono">DATABASE</span><span class="stack-tech">MySQL 8 · Flyway</span><span class="stack-note">Versioned relational schema with foreign keys, unique membership keys, and status constraints.</span></div>
+        </div>
+        <div class="auth-note"><span class="label mono">REQUEST PATH</span><p>Browser → JWT filter → REST controller → service-layer rules → JdbcTemplate → MySQL. Circle and project creation run transactionally with the creator's owner membership.</p></div>
+      </div>
+    </section>
+
+    <section class="case-section" aria-labelledby="decisions-title">
+      <div class="section-rail mono"><span>05 / TECHNICAL DECISIONS</span><span class="rail-line"></span></div>
+      <div class="section-content">
+        <h2 id="decisions-title">Rules belong<br>at the boundary.</h2>
+        <ol class="steps">
+          <li><span class="step-no mono">01</span><h3>Membership is access control</h3><p>Project membership is checked by task reads and writes—not just hidden or shown in the UI. Joining a circle-linked project also requires active membership in its circle.</p><span class="step-meta mono">AUTHORIZE EVERY REQUEST</span></li>
+          <li><span class="step-no mono">02</span><h3>Create ownership atomically</h3><p>Creating a circle or project also creates its owner's membership in the same transaction, avoiding a resource without its initial owner if either write fails.</p><span class="step-meta mono">TRANSACTIONAL WRITE</span></li>
+          <li><span class="step-no mono">03</span><h3>Make conflicts explicit</h3><p>Unique membership keys prevent duplicate joins. A second active join or an owner's attempt to leave returns a conflict; unauthorized project access is forbidden.</p><span class="step-meta mono">CONSTRAINTS · API ERRORS</span></li>
+        </ol>
+        <div class="auth-note"><span class="label mono">PERSISTENCE CHOICE</span><p>Spring JdbcTemplate keeps database access explicit, but it means mapping query results and handling constraint conflicts deliberately in each service.</p></div>
+      </div>
+    </section>
+
+    <section class="case-section" aria-labelledby="contribution-title">
+      <div class="section-rail mono"><span>06 / MY CONTRIBUTION</span><span class="rail-line"></span></div>
       <div class="section-content notes-layout">
-        <div><h2 id="notes-title">Keeping a user recognised <br>across eight pages.</h2></div>
+        <div><h2 id="contribution-title">Team ideas.<br>My implementation.</h2></div>
         <div class="notes-copy">
-          <p>Signing in is the easy part. After that, every page has to keep proving who it is talking to, and the backend has to reject the requests that stop proving it — missing, malformed, expired, or belonging to a deactivated account. With a multi-page frontend and no framework, that contract has to be deliberate or it breaks one page at a time.</p>
+          <p>This was a group project, but I implemented the product end to end. My teammates helped shape ideas and gave feedback; I turned those ideas into the working system.</p>
           <ul class="plain-list">
-            <li>Built the frontend interface and user-facing pages.</li>
-            <li>Connected each page to the backend REST API.</li>
-            <li>Centralised requests in one wrapper that attaches the stored bearer token.</li>
-            <li>Worked on interface consistency and responsive behaviour.</li>
+            <li>Built the multi-page frontend and its authentication, profile, discovery, circle, project, and task flows.</li>
+            <li>Implemented the Spring Boot REST API, service-layer rules, JWT authentication, and BCrypt password handling.</li>
+            <li>Built the MySQL schema and Flyway migrations, then connected the client and backend through a shared API layer.</li>
+            <li>Handled membership and project-access rules across circles, projects, and task assignment.</li>
           </ul>
-          <div class="scope-note"><strong>Current scope:</strong> Phase 1 runs locally. Possible next steps are messaging, notifications, skill-based recommendations, and more circle functionality.</div>
+          <div class="scope-note"><strong>Team contribution:</strong> Ideas and feedback came from the group; I was responsible for implementing them across the stack.</div>
         </div>
       </div>
     </section>
