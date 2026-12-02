@@ -12,7 +12,7 @@ open directly.
 
 - **Markup / styling** — hand-written HTML and CSS, no preprocessor
 - **Scripting** — vanilla JS (`script.js`, `theme-init.js`)
-- **Type** — Space Grotesk (display) and IBM Plex Mono (labels, metadata)
+- **Type** — Barlow Condensed (display), DM Sans (body), and IBM Plex Mono (labels, metadata)
 - **Deployment** — Vercel, static output
 
 ## Features
@@ -63,7 +63,7 @@ plain files and open full size from the archive.
 
 ## Notes
 
-- The site is deliberately restrained: monochrome, one accent, `01 / 02 / 03` section numbering,
-  and a paper-grain overlay for texture.
+- The visual direction is dark and editorial: black, midnight blue, acid-lime accents, oversized
+  halftone typography, and a subtle grain overlay.
 - Project copy is written to describe what each project is and what it does not yet do, rather
   than to oversell it.

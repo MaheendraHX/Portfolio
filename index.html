@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b0a09">
+  <meta name="theme-color" content="#0a0a0a">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <meta name="description" content="Maheendra Menon's corner of the internet: a collection of software, interfaces, and experiments built in Kerala.">
+  <meta name="description" content="Maheendra Menon's corner of the internet: software, interfaces, and experiments built in Kerala.">
   <meta name="author" content="Maheendra Menon">
   <link rel="canonical" href="https://portfolio-six-rho-47.vercel.app/">
   <meta property="og:type" content="website">
@@ -17,214 +17,214 @@
   <script src="theme-init.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <style id="theme-token-fallback">:root,html{--paper:#0b0a09;--paper-2:#161514;--ink:#f2f0eb;--soft-ink:#d6d3cb;--muted:#9c9992;--rule:rgba(242,240,235,.16);--accent:#e2664a;--accent-dark:#c94932;--mono:'IBM Plex Mono',ui-monospace,SFMono-Regular,Consolas,monospace;--sans:'Space Grotesk',Arial,sans-serif;--ease:cubic-bezier(.2,.8,.2,1);--gutter:clamp(20px,5vw,76px)}html[data-theme="light"]{--paper:#f4f1ea;--paper-2:#e7e3d9;--ink:#191715;--soft-ink:#35322d;--muted:#5f5b53;--rule:rgba(25,23,21,.16);--accent:#a8452f;--accent-dark:#8a3623;color-scheme:light}</style>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js" integrity="sha384-3vCAhD+a3BOliP3QqjQINn6ZWiZxoqu0WFxX5ZQZgqekDZuSb1mJBrrLMmu94H8f" crossorigin="anonymous" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js" integrity="sha384-H2WL1iy/jKQQ7MTHU2hskZKNHTYWWD/KgKE1vCNnaWY8An2ESTh23KN/fTp8XS3j" crossorigin="anonymous" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.30/dist/lenis.min.js" integrity="sha384-z+kih++H4MusvnV4RVSUxpzFn/GVoeNl+dnM4RUkmy8lIBvvB4E1q9sINYhS9Bcj" crossorigin="anonymous" defer></script>
   <script src="script.js" defer></script>
 </head>
-<body class="intro-open">
-  <a class="skip-link" href="#about">Skip to the about section</a>
-  <div class="page-grain" aria-hidden="true"></div>
-  <div class="intro-blackout" id="introBlackout" aria-hidden="true"><span class="intro-name" id="introName">MAHEENDRA MENON</span><span class="intro-index mono">PERSONAL SITE / KERALA</span></div>
-  <div class="scroll-meter" aria-hidden="true"><span id="scrollMeter"></span></div>
+<body>
 
-  <header class="site-header" id="top">
-    <a class="wordmark" href="#home" aria-label="Maheendra Menon, home"><span class="wordmark-mark">M<span>.</span></span><span class="wordmark-name">MAHEENDRA MENON<br><small>PERSONAL SITE / KERALA</small></span></a>
+  <a class="skip-link" href="#home">Skip to the about section</a>
+
+  <div class="grain" aria-hidden="true"></div>
+  <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+  <header class="masthead" id="top">
+    <a class="brand" href="#home" aria-label="Maheendra Menon, home">
+      <span class="brand-mark">M</span>
+      <span class="brand-text">MAHEENDRA MENON<br><small>KERALA / IN</small></span>
+    </a>
     <nav class="nav" id="mainNav" aria-label="Main navigation">
-      <a href="#home" class="nav-link is-current">HOME</a>
-      <a href="#about" class="nav-link">ABOUT</a>
-      <a href="#work" class="nav-link">WORK</a>
-      <a href="#certificates" class="nav-link">CERTIFICATES</a>
-      <a href="#contact" class="nav-link">CONTACT</a>
+      <a href="#work"><span class="nav-no">01</span>Work</a>
+      <a href="#certificates"><span class="nav-no">02</span>Certificates</a>
+      <a href="#about"><span class="nav-no">03</span>About</a>
+      <a href="#contact"><span class="nav-no">04</span>Contact</a>
     </nav>
-    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light theme" aria-pressed="false" title="Switch to light theme">
-      <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
-      <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.2 15.1A8.5 8.5 0 0 1 8.9 3.8 8.6 8.6 0 1 0 20.2 15.1Z"></path></svg>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-controls="mainNav" aria-expanded="false">
+      <span></span><span></span>
     </button>
-    <button class="nav-toggle" id="navToggle" type="button" aria-label="Open navigation" aria-controls="mainNav" aria-expanded="false"><span></span><span></span></button>
   </header>
 
   <main>
-    <section class="intro" id="home" aria-labelledby="hero-title">
-      <div class="hero-layout">
-        <div class="hero-copy">
-          <p class="eyebrow"><span class="status-dot"></span> CSE STUDENT · DEVELOPER · KERALA, INDIA</p>
-          <h1 id="hero-title" class="hero-title" aria-label="Maheendra Menon"><span class="hero-line" data-split>MAHEENDRA</span><span class="hero-line hero-line-second"><span data-split>MENON</span><span class="hero-period">.</span></span></h1>
-          <div class="hero-bottomline">
-            <p class="hero-statement">A personal AI assistant, a study workspace, a game you play with your hands,<br>and a platform for finding the people to build with.</p>
-            <div class="hero-actions">
-              <a class="enter-link" id="enterWork" href="#work"><span>SEE THE WORK</span><span class="arrow-down" aria-hidden="true">↘</span></a>
-              <a class="quiet-link" href="#contact">SAY HELLO <span aria-hidden="true">↗</span></a>
-            </div>
-          </div>
-        </div>
-        <aside class="hero-index" aria-label="Things I have built">
-          <span class="hero-index-label mono">BUILT SO FAR</span>
-          <ul class="hero-index-list">
-            <li><a href="mavis.html"><span class="hi-mark"><img src="mavis-logo.svg" alt=""></span><span class="hi-name">Mavis</span><span class="hi-tag mono">AI</span></a></li>
-            <li><a href="kevin.html"><span class="hi-mark hi-mark-letter" aria-hidden="true">K</span><span class="hi-name">Kevin</span><span class="hi-tag mono">STUDY</span></a></li>
-            <li><a href="gesture-math.html"><span class="hi-mark"><img src="gesture-math-logo-light.png" alt="" loading="lazy"></span><span class="hi-name">Gesture Math</span><span class="hi-tag mono">CV</span></a></li>
-            <li><a href="syndeo.html"><span class="hi-mark"><img src="assets/images/syndeo/syndeo-mark-light.svg" alt="" loading="lazy"></span><span class="hi-name">SYNDEO</span><span class="hi-tag mono">JAVA</span></a></li>
-          </ul>
-        </aside>
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <canvas class="hero-particles" id="heroParticles" aria-hidden="true"></canvas>
+      <div class="hero-meta mono">
+        <span><span class="dot"></span> CSE STUDENT · DEVELOPER · KERALA, INDIA</span>
+        <span class="hero-clock">LOCAL TIME <i>·</i> <time id="istClock">--:--</time> IST</span>
       </div>
-      <div class="intro-bottom mono"><span>PORTFOLIO / 2026</span></div>
+
+      <div class="hero-grid" data-reveal>
+        <div class="hero-copy">
+          <h1 id="hero-title" class="hero-title"><span class="hero-line">A developer who</span><span class="hero-line accent">builds what</span><span class="hero-line">he imagines.</span></h1>
+          <p class="hero-lede">Curious about software, interfaces, AI, and computer vision — and I ship what I learn in real code. Some things work on the first try. Most things teach me something.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#work">SEE THE WORK <span aria-hidden="true">↘</span></a>
+            <a class="text-link" href="#contact">SAY HELLO <span aria-hidden="true">↗</span></a>
+          </div>
+          <p class="hero-loc mono">BASED IN KERALA, INDIA · STUDYING AT TOCH INSTITUTE OF SCIENCE AND TECHNOLOGY</p>
+        </div>
+        <figure class="hero-mark-figure">
+          <div class="hero-mark-art" aria-hidden="true">
+            <span class="hero-monogram">M</span>
+          </div>
+          <figcaption class="mono"><span>MAHEENDRA MENON</span><span>KERALA / IN ↗</span></figcaption>
+        </figure>
+      </div>
+
+      <div class="hero-bottom mono">
+        <span>PORTFOLIO / 2026</span>
+        <span class="scroll-cue">SCROLL ↓</span>
+      </div>
     </section>
 
-    <div class="archive" id="archive">
-
-
-      <section class="section about-section" id="about" aria-labelledby="about-title" data-reveal>
-        <div class="section-rail"><span class="section-number mono">01 / A NOTE</span><span class="section-tick" aria-hidden="true"></span></div>
-        <div class="about-content">
-          <p class="eyebrow">A LITTLE CONTEXT</p>
-          <h2 id="about-title" class="about-heading">Still learning.<br><span>Usually by building.</span></h2>
-          <div class="about-body">
-            <p>I’m Maheendra, a CSE student in Kerala. I like getting curious about software, interfaces, AI, and computer vision — then following a random idea far enough to make a project out of it.</p>
-            <p>Some things work on the first try. Most things teach me something. This site is where I keep them.</p>
-          </div>
-          <p class="about-colophon mono">CURRENTLY STUDYING AT TOCH INSTITUTE OF SCIENCE AND TECHNOLOGY</p>
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="section-rail">
+        <span class="section-no mono">01 / ABOUT</span>
+        <span class="section-tick" aria-hidden="true"></span>
+      </div>
+      <div class="section-body">
+        <p class="eyebrow mono">A LITTLE CONTEXT</p>
+        <h2 id="about-title" class="section-heading">Still learning.<br><span class="muted">Usually by building.</span></h2>
+        <div class="about-grid">
+          <p>I’m Maheendra, a CSE student in Kerala. I like getting curious about software, interfaces, AI, and computer vision — then following a random idea far enough to make a project out of it.</p>
+          <p>This site is where I keep them: four builds, ten certificates, one hackathon, and a growing list of things I want to try next.</p>
         </div>
-      </section>
-
-      <section class="section work-section" id="work" aria-labelledby="work-title">
-        <div class="section-rail"><span class="section-number mono">02 / THE WORK</span><span class="section-tick" aria-hidden="true"></span></div>
-        <div class="work-content">
-          <div class="section-heading-row" data-reveal>
-            <div><p class="eyebrow">A SMALL, GROWING ARCHIVE</p><h2 id="work-title" class="section-heading">Made to find out.</h2></div>
-            <p class="heading-note">Four builds, in the order they happened.</p>
-          </div>
-
-          <article class="project project-mavis" data-reveal>
-            <div class="project-visual mavis-visual" aria-label="Mavis project mark">
-              <img src="mavis-logo.svg" alt="Mavis mark" loading="lazy">
-              <dl class="plate-spec mono">
-                <div><dt>MODEL</dt><dd>Gemini 2.5 Flash</dd></div>
-                <div><dt>FALLBACK</dt><dd>Groq Compound</dd></div>
-                <div><dt>BACKEND</dt><dd>FastAPI · Python</dd></div>
-                <div><dt>FRONTEND</dt><dd>React · Tailwind</dd></div>
-                <div><dt>DEPLOY</dt><dd>Render + Vercel</dd></div>
-                <div><dt>STATE</dt><dd>Rebuilding</dd></div>
-              </dl>
-            </div>
-            <div class="project-copy">
-              <div class="project-kicker mono"><span>01</span><span>AI PRODUCT UI</span><span>BEING REBUILT</span></div>
-              <h3>Mavis<span class="project-period">.</span></h3>
-              <p class="project-deck">A multimodal AI assistant for live web research, file and image analysis, and conversations that keep their context close. The web version is being rebuilt.</p>
-              <div class="project-foot"><span class="project-stack">React <i>·</i> FastAPI <i>·</i> Python</span><span class="project-links"><a class="text-link" href="mavis.html">Read case study <span aria-hidden="true">↘</span></a></span></div>
-            </div>
-          </article>
-
-          <article class="project project-kevin" data-reveal>
-            <div class="project-copy">
-              <div class="project-kicker mono"><span>02</span><span>AI-ASSISTED BUILD</span><span>LIVE</span></div>
-              <h3>Kevin<span class="project-period">.</span></h3>
-              <p class="project-deck">An AI-assisted study workspace built with Manus AI: a way to turn notes and readings into structured subjects, cited answers, recall cards, and practice quizzes.</p>
-              <div class="project-foot"><span class="project-stack">Manus AI <i>·</i> AI-assisted development</span><span class="project-links"><a class="text-link" href="kevin.html">Read case study <span aria-hidden="true">↘</span></a><a class="text-link" href="https://kevin-lilac-delta.vercel.app/" target="_blank" rel="noopener noreferrer">Open the project <span aria-hidden="true">↗</span></a><a class="text-link" href="https://github.com/MaheendraHX/Kevin" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></span></div>
-            </div>
-            <div class="project-visual kevin-visual" aria-hidden="true"><span class="kevin-letter">K</span><span class="kevin-annotation mono">NOTES IN<br>NOTES OUT<br>BETTER QUESTIONS?</span><span class="kevin-index mono">STUDY / 02</span></div>
-          </article>
-
-          <article class="project project-gesture" data-reveal>
-            <div class="project-visual gesture-visual">
-              <img class="mark-dark" src="gesture-math-logo.png" alt="Gesture Math project mark" loading="lazy">
-              <img class="mark-light" src="gesture-math-logo-light.png" alt="" aria-hidden="true" loading="lazy">
-              <span class="gesture-scribble" aria-hidden="true">hands, meet numbers</span>
-            </div>
-            <div class="project-copy">
-              <div class="project-kicker mono"><span>03</span><span>COMPUTER VISION</span><span>LIVE</span></div>
-              <h3>Gesture Math<span class="project-period">.</span></h3>
-              <p class="project-deck">What if you could solve equations with your hands? A small math game that makes gestures the input and quick feedback the point.</p>
-              <div class="project-foot"><span class="project-stack">JavaScript <i>·</i> CSS <i>·</i> HTML</span><span class="project-links"><a class="text-link" href="gesture-math.html">Read case study <span aria-hidden="true">↘</span></a><a class="text-link" href="https://gesture-math.vercel.app/" target="_blank" rel="noopener noreferrer">Try it <span aria-hidden="true">↗</span></a><a class="text-link" href="https://github.com/MaheendraHX/Math-game" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></span></div>
-            </div>
-          </article>
-
-         <article class="project project-syndeo" data-reveal>
-  <div class="syndeo-art">
-    <img
-      class="mark-dark"
-      src="assets/images/syndeo/syndeo-mark.svg"
-      alt="SYNDEO connected-node mark"
-      loading="lazy"
-    >
-    <img
-      class="mark-light"
-      src="assets/images/syndeo/syndeo-mark-light.svg"
-      alt=""
-      aria-hidden="true"
-      loading="lazy"
-    >
-    <span class="syndeo-caption mono">GOOD IDEAS<br>DON’T HAPPEN ALONE.</span>
-  </div>
-
-  <div class="project-copy">
-    <div class="project-kicker mono">
-      <span>04</span>
-      <span>COLLABORATION PLATFORM</span>
-      <span>CASE STUDY</span>
-    </div>
-
-    <h3>SYNDEO<span class="project-period">.</span></h3>
-
-    <p class="project-deck">
-      A student collaboration platform for finding people with shared skills,
-      interests, goals, and availability — then building together through
-      circles, projects, and task tracking.
-    </p>
-
-    <div class="project-foot">
-      <span class="project-stack">
-        HTML <i>·</i> CSS <i>·</i> JavaScript <i>·</i>
-        Java <i>·</i> Spring Boot <i>·</i> MySQL
-      </span>
-
-      <span class="project-links">
-        <a
-          class="text-link"
-          href="syndeo.html"
-        >Read case study <span aria-hidden="true">↘</span></a>
-
-        <a
-          class="text-link"
-          href="https://github.com/MaheendraHX/SYNDEO"
-          target="_blank"
-          rel="noopener noreferrer"
-        >GitHub <span aria-hidden="true">↗</span></a>
-      </span>
-    </div>
-  </div>
-</article>
+        <div class="stats">
+          <div class="stat"><span class="stat-num">04</span><span class="stat-label mono">PROJECTS BUILT</span></div>
+          <div class="stat"><span class="stat-num">10</span><span class="stat-label mono">CERTIFICATES</span></div>
+          <div class="stat"><span class="stat-num">01</span><span class="stat-label mono">HACKATHON</span></div>
+          <div class="stat"><span class="stat-num">∞</span><span class="stat-label mono">IDEAS TO TRY</span></div>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <section class="section certificates-section" id="certificates" aria-labelledby="certificates-title" data-reveal>
-        <div class="section-rail"><span class="section-number mono">03 / THE PAPER TRAIL</span><span class="section-tick" aria-hidden="true"></span></div>
-        <div class="certificates-content">
-          <p class="eyebrow">COURSES, WORKSHOPS & OTHER RECEIPTS</p>
-          <div class="cert-heading-row"><h2 id="certificates-title" class="cert-heading">Things I’ve<br>learned along the way.</h2><p class="heading-note">Open an entry to see the document.</p></div>
-          <div class="certificate-list">
-            <details class="certificate-entry"><summary><span class="certificate-no mono">01</span><span class="certificate-name">Software Engineering 101</span><span class="certificate-issuer">ADVAY Workshops · IEEE Computer Society TocH &amp; Core.ai</span><span class="certificate-date mono">FEB 13, 2026</span><span class="certificate-open" aria-hidden="true">↗</span></summary><div class="certificate-preview"><img src="cert-advay26.jpg" alt="Software Engineering 101 certificate" loading="lazy"><a href="cert-advay26.jpg" target="_blank" rel="noopener noreferrer">Open full certificate ↗</a></div></details>
-            <details class="certificate-entry"><summary><span class="certificate-no mono">02</span><span class="certificate-name">AI Industry Internship</span><span class="certificate-issuer">Lifosys Digital Systems &amp; Aiilab</span><span class="certificate-date mono">JUN 3 – JUL 3, 2026</span><span class="certificate-open" aria-hidden="true">↗</span></summary><div class="certificate-preview"><img src="cert-lifosys-aiilab.jpg" alt="AI Industry Internship certificate" loading="lazy"><a href="cert-lifosys-aiilab.jpg" target="_blank" rel="noopener noreferrer">Open full certificate ↗</a></div></details>
-            <details class="certificate-entry"><summary><span class="certificate-no mono">03</span><span class="certificate-name">Wireless Robotic Car</span><span class="certificate-issuer">TATHVA ’25 · NIT Calicut</span><span class="certificate-date mono">OCT 24–26, 2025</span><span class="certificate-open" aria-hidden="true">↗</span></summary><div class="certificate-preview"><img src="cert-tathva25.jpg" alt="Wireless Robotic Car workshop certificate" loading="lazy"><a href="cert-tathva25.jpg" target="_blank" rel="noopener noreferrer">Open full certificate ↗</a></div></details>
-            <details class="certificate-entry"><summary><span class="certificate-no mono">04</span><span class="certificate-name">HACKLAB.exe: Cyber Security</span><span class="certificate-issuer">TECHFOSS 2026 · Toc H Dept. of CSE / IEEE-CS</span><span class="certificate-date mono">FEB 27, 2026</span><span class="certificate-open" aria-hidden="true">↗</span></summary><div class="certificate-preview"><img src="cert-techfoss26.jpg" alt="HACKLAB.exe Cyber Security Workshop certificate" loading="lazy"><a href="cert-techfoss26.jpg" target="_blank" rel="noopener noreferrer">Open full certificate ↗</a></div></details>
-            <details class="certificate-entry"><summary><span class="certificate-no mono">05</span><span class="certificate-name">Cyber Verse: Blue Teaming</span><span class="certificate-issuer">IEEE Computer Society Kerala Chapter</span><span class="certificate-date mono">JUN 26, 2026</span><span class="certificate-open" aria-hidden="true">↗</span></summary><div class="certificate-preview"><img src="cert-cyberverse.jpg" alt="Cyber Verse Blue Teaming certificate" loading="lazy"><a href="cert-cyberverse.jpg" target="_blank" rel="noopener noreferrer">Open full certificate ↗</a></div></details>
-            <details class="certificate-entry"><summary><span class="certificate-no mono">06</span><span class="certificate-name">Digital Edge 101</span><span class="certificate-issuer">IT-ITeS Sector Skills Council, Nasscom</span><span class="certificate-date mono">MAR 14, 2026</span><span class="certificate-open" aria-hidden="true">↗</span></summary><div class="certificate-preview"><img src="cert-digital-edge-101.jpg" alt="Digital Edge 101 certificate of completion" loading="lazy"><a href="cert-digital-edge-101.jpg" target="_blank" rel="noopener noreferrer">Open full certificate ↗</a></div></details>
-            <details class="certificate-entry"><summary><span class="certificate-no mono">07</span><span class="certificate-name">Digital Edge 101 — Gold</span><span class="certificate-issuer">FutureSkills Prime · NASSCOM IT-ITeS SSC</span><span class="certificate-date mono">JUL 2, 2026</span><span class="certificate-open" aria-hidden="true">↗</span></summary><div class="certificate-preview"><img src="cert-futureskills-digital-edge-101-gold.jpg" alt="Digital Edge 101 Gold certificate" loading="lazy"><a href="cert-futureskills-digital-edge-101-gold.jpg" target="_blank" rel="noopener noreferrer">Open full certificate ↗</a></div></details>
-            <details class="certificate-entry"><summary><span class="certificate-no mono">08</span><span class="certificate-name">AI Capabilities and Limitations</span><span class="certificate-issuer">Claude Academy</span><span class="certificate-date mono">AUG 26, 2026</span><span class="certificate-open" aria-hidden="true">↗</span></summary><div class="certificate-preview"><img src="cert-claude-academy-ai-capabilities-limitations.png" alt="AI Capabilities and Limitations course completion badge" loading="lazy"><a href="cert-claude-academy-ai-capabilities-limitations.png" target="_blank" rel="noopener noreferrer">Open full certificate ↗</a></div></details>
-            <details class="certificate-entry"><summary><span class="certificate-no mono">09</span><span class="certificate-name">AI Fluency: Framework &amp; Foundations</span><span class="certificate-issuer">Anthropic</span><span class="certificate-date mono">DATE NOT SPECIFIED</span><span class="certificate-open" aria-hidden="true">↗</span></summary><div class="certificate-preview"><img src="cert-anthropic-ai-fluency.jpg" alt="AI Fluency: Framework and Foundations certificate of completion" loading="lazy"><a href="cert-anthropic-ai-fluency.jpg" target="_blank" rel="noopener noreferrer">Open full certificate ↗</a></div></details>
-            <details class="certificate-entry"><summary><span class="certificate-no mono">10</span><span class="certificate-name">Smart India Hackathon 2026 — Internal</span><span class="certificate-issuer">Toc H (TIST) · MoE Innovation Cell</span><span class="certificate-date mono">JUL 21 – SEP 14, 2026</span><span class="certificate-open" aria-hidden="true">↗</span></summary><div class="certificate-preview"><img src="cert-sih-2026.jpg" alt="Certificate of Appreciation for the Internal Smart India Hackathon 2026, awarded to Maheendra Menon of team Unriddle" loading="lazy"><a href="cert-sih-2026.jpg" target="_blank" rel="noopener noreferrer">Open full certificate ↗</a></div></details>
-          </div>
-          <p class="certificate-note mono">TEN DOCUMENTS, KEPT IN THEIR ORIGINAL FORM.</p>
+    <section class="work work-static" id="work" aria-labelledby="work-title">
+      <div class="work-head">
+        <div>
+          <p class="eyebrow mono">A SMALL, GROWING ARCHIVE</p>
+          <h2 id="work-title" class="section-heading">Made to<br>find out.</h2>
         </div>
-      </section>
+        <div class="work-head-aside">
+          <p class="heading-note">Scroll to browse. Open a card for its case study.</p>
+          <p class="work-counter mono" aria-hidden="true"><span id="workCurrent">01</span> / 04</p>
+        </div>
+      </div>
+      <div class="work-stage">
+        <div class="work-list" id="workTrack">
+          <a class="work-item" href="mavis.html" aria-label="Mavis case study, project 1 of 4">
+            <div class="work-card-top mono"><span>AI / RESEARCH</span><span class="work-no">01 / 04</span></div>
+            <span class="work-index mono" aria-hidden="true">01</span>
+            <h3 class="work-title">Mavis<span class="lime">.</span></h3>
+            <div>
+              <p class="work-desc">A multimodal AI assistant for live web research, file and image analysis, and conversations that keep their context close. The web version is being rebuilt.</p>
+              <div class="work-tags mono"><span>REACT</span><span>FASTAPI</span><span>PYTHON</span><span>GEMINI</span><span>GROQ</span></div>
+            </div>
+          </a>
+          <a class="work-item" href="kevin.html" aria-label="Kevin case study, project 2 of 4">
+            <div class="work-card-top mono"><span>AI / LEARNING</span><span class="work-no">02 / 04</span></div>
+            <span class="work-index mono" aria-hidden="true">02</span>
+            <h3 class="work-title">Kevin<span class="lime">.</span></h3>
+            <div>
+              <p class="work-desc">An AI-assisted study workspace built with Manus AI: notes and readings into structured subjects, cited answers, recall cards, and practice quizzes.</p>
+              <div class="work-tags mono"><span>MANUS AI</span><span>AI-ASSISTED DEVELOPMENT</span></div>
+            </div>
+          </a>
+          <a class="work-item" href="gesture-math.html" aria-label="Gesture Math case study, project 3 of 4">
+            <div class="work-card-top mono"><span>INTERACTION / GAME</span><span class="work-no">03 / 04</span></div>
+            <span class="work-index mono" aria-hidden="true">03</span>
+            <h3 class="work-title">Gesture Math<span class="lime">.</span></h3>
+            <div>
+              <p class="work-desc">What if you could solve equations with your hands? A small math game that makes gestures the input and quick feedback the point.</p>
+              <div class="work-tags mono"><span>JAVASCRIPT</span><span>CSS</span><span>HTML</span></div>
+            </div>
+          </a>
+          <a class="work-item" href="syndeo.html" aria-label="SYNDEO case study, project 4 of 4">
+            <div class="work-card-top mono"><span>COLLABORATION / WEB</span><span class="work-no">04 / 04</span></div>
+            <span class="work-index mono" aria-hidden="true">04</span>
+            <h3 class="work-title">SYNDEO<span class="lime">.</span></h3>
+            <div>
+              <p class="work-desc">A student collaboration platform for finding people with shared skills, interests, goals, and availability — then building together through circles, projects, and task tracking.</p>
+              <div class="work-tags mono"><span>HTML</span><span>CSS</span><span>JAVASCRIPT</span><span>SPRING BOOT</span><span>MYSQL</span></div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
 
-      <section class="contact-section" id="contact" aria-labelledby="contact-title" data-reveal>
-        <div class="contact-top mono"><span>04 / THE OPEN TAB</span><span>YOU MADE IT TO THE END.</span></div>
-        <div class="contact-main"><p class="eyebrow">THAT’S THE SHORT VERSION</p><h2 id="contact-title">Got an idea?<br><em>Let’s see where it goes.</em></h2><p class="contact-copy">I’m open to internships, freelance work, and thoughtful collaborations. If you’ve got something interesting on your mind, I’m easy to find.</p><a class="contact-email" href="mailto:maheendramenon@gmail.com">maheendramenon@gmail.com <span aria-hidden="true">↗</span></a></div>
-        <div class="contact-bottom"><a href="tel:+919746945370">+91 97469 45370</a><div class="social-links"><a href="https://github.com/MaheendraHX" target="_blank" rel="noopener noreferrer">GITHUB ↗</a><a href="https://www.linkedin.com/in/maheendramenon" target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a><a href="https://www.instagram.com/x_tr_em_er/" target="_blank" rel="noopener noreferrer">INSTAGRAM ↗</a></div><a href="#top" class="back-top">BACK TO TOP ↑</a></div>
-      </section>
-      <footer class="site-footer mono"><span>MADE BY MAHEENDRA, IN KERALA.</span><span>PERSONAL SITE / 2026</span></footer>
-    </div>
+    <section class="section section-mid" id="process" aria-labelledby="process-title">
+      <div class="section-rail">
+        <span class="section-no mono">03 / PROCESS</span>
+        <span class="section-tick" aria-hidden="true"></span>
+      </div>
+      <div class="section-body">
+        <p class="eyebrow mono">HOW I THINK AND BUILD</p>
+        <h2 id="process-title" class="section-heading">From curiosity<br>to something real.</h2>
+        <div class="process-grid">
+          <div class="process-step" data-reveal>
+            <span class="step-no mono">01</span>
+            <h3>Explore</h3>
+            <p>Follow a random idea far enough to understand the shape of it. Read, tinker, break things, take notes.</p>
+          </div>
+          <div class="process-step" data-reveal>
+            <span class="step-no mono">02</span>
+            <h3>Build</h3>
+            <p>Make the smallest version that proves the idea. Ship it, use it, find out what's actually missing.</p>
+          </div>
+          <div class="process-step" data-reveal>
+            <span class="step-no mono">03</span>
+            <h3>Share</h3>
+            <p>Write the case study, keep the receipts, move on to the next curious thing.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cert-preview-section" id="certificates" aria-labelledby="certificates-title">
+      <div class="section-rail">
+        <span class="section-no mono">04 / CERTIFICATES</span>
+        <span class="section-tick" aria-hidden="true"></span>
+      </div>
+      <div class="section-body">
+        <div class="cert-preview">
+          <div>
+            <p class="eyebrow mono">COURSES, WORKSHOPS & OTHER RECEIPTS</p>
+            <h2 id="certificates-title" class="section-heading">Things I've<br>learned along the way.</h2>
+            <p class="cert-intro">Ten credentials from courses, workshops, and a hackathon, collected in one place.</p>
+          </div>
+          <a class="btn" href="certificates.html">VIEW ALL 10 CERTIFICATES <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-contact" id="contact" aria-labelledby="contact-title">
+      <div class="section-rail">
+        <span class="section-no mono">05 / CONTACT</span>
+        <span class="section-tick" aria-hidden="true"></span>
+      </div>
+      <div class="section-body contact-body">
+        <p class="eyebrow mono">THAT'S THE SHORT VERSION</p>
+        <h2 id="contact-title" class="contact-heading">Got an idea?<br><span class="lime">Let's see where it goes.</span></h2>
+        <p class="contact-copy">I'm open to internships, freelance work, and thoughtful collaborations. If you've got something interesting on your mind, I'm easy to find.</p>
+        <a class="contact-email" href="mailto:maheendramenon@gmail.com">maheendramenon@gmail.com <span aria-hidden="true">↗</span></a>
+        <div class="contact-bottom">
+          <a href="tel:+919746945370">+91 97469 45370</a>
+          <div class="social-links">
+            <a href="https://github.com/MaheendraHX" target="_blank" rel="noopener noreferrer">GITHUB ↗</a>
+            <a href="https://www.linkedin.com/in/maheendramenon" target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a>
+            <a href="https://www.instagram.com/x_tr_em_er/" target="_blank" rel="noopener noreferrer">INSTAGRAM ↗</a>
+          </div>
+          <a href="#top" class="back-top">BACK TO TOP ↑</a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer mono">
+      <span>MADE BY MAHEENDRA, IN KERALA.</span>
+      <span>PERSONAL SITE / 2026</span>
+    </footer>
   </main>
+
 </body>
 </html>
